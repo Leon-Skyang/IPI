@@ -1,0 +1,10 @@
+region,treatment,intensity
+III_FA_like,Soil + Al(III),6641.94631
+III_FA_like,Soil,19977.80204
+III_FA_like,Soil + HA,67257.64537
+IV_SMP_like,Soil + Al(III),5143.81943
+IV_SMP_like,Soil,23610.12129
+IV_SMP_like,Soil + HA,0.0
+V_HA_like,Soil + Al(III),7578.98321
+V_HA_like,Soil,69042.08035
+V_HA_like,Soil + HA,731070.4448

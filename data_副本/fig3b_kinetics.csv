@@ -1,0 +1,17 @@
+time,soil,condition,mean,sd
+0.0,Untreated,Light,0.0,0.0
+0.0,Untreated,Dark,0.0,0.0
+0.0,gamma-Irradiated,Light,0.0,0.0
+0.0,gamma-Irradiated,Dark,0.0,0.0
+24.0,Untreated,Light,28.57984,3.03645
+24.0,Untreated,Dark,9.30468,1.14273
+24.0,gamma-Irradiated,Light,11.62915,1.19023
+24.0,gamma-Irradiated,Dark,8.85805,0.67196
+48.0,Untreated,Light,55.89085,10.79882
+48.0,Untreated,Dark,29.82416,2.16528
+48.0,gamma-Irradiated,Light,21.72858,0.0
+48.0,gamma-Irradiated,Dark,14.34476,0.26975
+72.0,Untreated,Light,61.64538,9.60271
+72.0,Untreated,Dark,48.09932,6.72042
+72.0,gamma-Irradiated,Light,35.23457,2.78702
+72.0,gamma-Irradiated,Dark,22.32974,4.09042

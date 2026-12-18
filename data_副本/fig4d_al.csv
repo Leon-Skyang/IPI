@@ -1,0 +1,41 @@
+depth,condition,treatment,mean,sd
+2.0,Light,Control,2.4815,0.34153
+2.0,Light,+ Al(III),2.3,1.28128
+2.0,Dark,Control,2.52,0.79
+2.0,Dark,+ Al(III),0.97,0.08
+0.0,Light,Control,3.508,0.08485
+0.0,Light,+ Al(III),2.7225,0.51265
+0.0,Dark,Control,3.19,0.37
+0.0,Dark,+ Al(III),1.33,0.08
+-2.0,Light,Control,3.9915,0.93974
+-2.0,Light,+ Al(III),3.8705,0.25668
+-2.0,Dark,Control,4.25,0.35
+-2.0,Dark,+ Al(III),3.19,0.04
+-4.0,Light,Control,8.4605,3.16006
+-4.0,Light,+ Al(III),4.897,0.85418
+-4.0,Dark,Control,4.78,0.61
+-4.0,Dark,+ Al(III),3.88,1.11
+-6.0,Light,Control,11.1785,2.0499
+-6.0,Light,+ Al(III),6.2865,1.62281
+-6.0,Dark,Control,5.46,0.78
+-6.0,Dark,+ Al(III),4.96,0.25
+-8.0,Light,Control,14.319,0.68307
+-8.0,Light,+ Al(III),6.89,1.11016
+-8.0,Dark,Control,6.46,0.59
+-8.0,Dark,+ Al(III),6.35,0.34
+-10.0,Light,Control,16.3725,0.51265
+-10.0,Light,+ Al(III),8.642,0.0
+-10.0,Dark,Control,7.07,0.73
+-10.0,Dark,+ Al(III),8.04,1.03
+-12.0,Light,Control,18.5105,0.46033
+-12.0,Light,+ Al(III),9.3835,0.46033
+-12.0,Dark,Control,7.44,0.96
+-12.0,Dark,+ Al(III),9.18,1.62
+-14.0,Light,Control,20.215,0.84994
+-14.0,Light,+ Al(III),10.756,1.28128
+-14.0,Dark,Control,8.39,0.94
+-14.0,Dark,+ Al(III),10.99,0.77
+-16.0,Light,Control,21.9095,0.36982
+-16.0,Light,+ Al(III),11.118,1.4524
+-16.0,Dark,Control,9.13,0.79
+-16.0,Dark,+ Al(III),12.32,0.26

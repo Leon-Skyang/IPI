@@ -1,0 +1,11 @@
+depth,condition,temp
+2.0,Light,35.3
+2.0,Dark,32.5
+0.0,Light,35.2
+0.0,Dark,34.2
+-2.0,Light,36.8
+-2.0,Dark,36.5
+-10.0,Light,36.8
+-10.0,Dark,36.3
+-20.0,Light,37.0
+-20.0,Dark,36.3

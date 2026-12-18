@@ -1,0 +1,41 @@
+depth,condition,treatment,mean,sd
+2.0,Light,Control,3.931,1.16517
+2.0,Light,+ HA,6.669,1.67503
+2.0,Dark,Control,4.84,0.25
+2.0,Dark,+ HA,6.89,1.63
+0.0,Light,Control,5.82133,2.05616
+0.0,Light,+ HA,9.60833,0.31976
+0.0,Dark,Control,5.08,0.09
+0.0,Dark,+ HA,7.44,1.36
+-2.0,Light,Control,9.608,3.22113
+-2.0,Light,+ HA,16.05067,0.48848
+-2.0,Dark,Control,5.92,0.08
+-2.0,Dark,+ HA,8.52,0.51
+-4.0,Light,Control,14.68167,4.78181
+-4.0,Light,+ HA,22.017,1.08818
+-4.0,Dark,Control,7.19,1.2
+-4.0,Dark,+ HA,9.12,1.03
+-6.0,Light,Control,20.037,5.30714
+-6.0,Light,+ HA,25.39233,1.8801
+-6.0,Dark,Control,8.4,0.68
+-6.0,Dark,+ HA,9.61,2.05
+-8.0,Light,Control,20.56033,4.46541
+-8.0,Light,+ HA,25.31167,2.03233
+-8.0,Dark,Control,9.79,0.59
+-8.0,Dark,+ HA,10.94,2.39
+-10.0,Light,Control,22.023,1.63791
+-10.0,Light,+ HA,27.768,0.68692
+-10.0,Dark,Control,9.73,0.34
+-10.0,Dark,+ HA,11.54,2.22
+-12.0,Light,Control,22.211,2.55228
+-12.0,Light,+ HA,28.73433,1.8488
+-12.0,Dark,Control,12.38,0.86
+-12.0,Dark,+ HA,12.75,0.68
+-14.0,Light,Control,22.69433,2.70219
+-14.0,Light,+ HA,30.121,0.56267
+-14.0,Dark,Control,10.88,0.94
+-14.0,Dark,+ HA,13.23,0.0
+-16.0,Light,Control,23.54033,4.57797
+-16.0,Light,+ HA,30.53967,0.45937
+-16.0,Dark,Control,12.39,1.53
+-16.0,Dark,+ HA,14.02,0.6
